@@ -23,7 +23,7 @@ func main() {
 	os.WriteFile("./FantasyBooks.csv", []byte(""), 0644)
 
 	appendToFile("./FantasyBooks.csv", "--->Number=>Name||Price||Stock\n") // adding header row(for csv file)
-	fmt.Println("Number, Name, Price, Stock")
+	fmt.Println("Number, Name, Price, Stock haha")
 	
 	c := colly.NewCollector()
 
